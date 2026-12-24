@@ -5,7 +5,13 @@
 This project demonstrates how to perform **Static Application Security Testing (SAST)** on a sample web application containing HTML and JavaScript source code using SonarQube and Docker.
 
 The objective is to configure SonarQube Scanner, connect it to a SonarQube server, analyze application source code, identify code quality and security-related issues, and review the analysis results through the SonarQube dashboard.
+
+### 1. SonarQube Project Health Dashboard
+
+![SonarQube Project Health Dashboard](./images/Screenshot%202026-12-24%20103411.png)
+
 ### 2. SonarQube SAST Analysis Results
+
 
 ![SonarQube SAST Analysis Results](./images/Screenshot%202026-12-24%20103430.png)
 
