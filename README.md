@@ -446,6 +446,22 @@ The initial assessment reported two reliability issues, zero security issues, ze
 
 This exercise established a practical foundation for source-code security analysis and future DevSecOps integration.
 
+
+## 19. Scan Evidence – SonarQube Dashboard
+
+### Screenshot 1 – Project Health Dashboard
+
+This screenshot shows the SonarQube project overview, Quality Gate status, and analysis metrics.
+
+![SonarQube Project Health Dashboard](screenshots/Screenshot%202026-12-24%20103411.png)
+
+### Screenshot 2 – SAST Analysis Results
+
+This screenshot shows the findings identified during the initial source-code analysis.
+
+![SonarQube SAST Analysis Results](screenshots/Screenshot%202026-12-24%20103430.png)
+
+
 ---
 
 **Project:** HTML & JavaScript SAST Assessment  
